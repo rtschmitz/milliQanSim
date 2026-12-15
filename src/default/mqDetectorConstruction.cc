@@ -168,11 +168,11 @@ G4VPhysicalVolume* mqDetectorConstruction::SetupGeometry() {
  
 
 	G4double wrapRefl = 0.97;//0.97;
-	G4double scintX = 50/2*mm;
-	G4double scintY = 50/2*mm;
-	G4double scintXY = 50/2*mm;
-	G4double scintZ  = 600/2*mm;//(each of these dimensions represents the half-width; e.g. this is 600mm long)
-	G4double subBarSpacing = 1*mm;
+	G4double scintX = 50.0/2*mm;
+	G4double scintY = 50.0/2*mm;
+	G4double scintXY = 50.0/2*mm;
+	G4double scintZ  = 600.0/2*mm;//(each of these dimensions represents the half-width; e.g. this is 600mm long)
+	G4double subBarSpacing = 1.0*mm;
 
 	G4double airGapThickness = 0.05*cm; //1*mm
 	G4double wrapThickness = 0.05*cm; //3*mm
@@ -216,17 +216,17 @@ G4VPhysicalVolume* mqDetectorConstruction::SetupGeometry() {
 	this->SetNBarPerLayer(nBarXCount*nBarYCount);
 	this->SetNLayer(nLayers);
  	
-	 G4double outerRadius_pmt   = 51* mm /2.; //26 //52
-	 G4double outerRadius_cath  = 46* mm /2.; //26 //52
-	 G4double height_pmt        = 150* mm; //147.*mm; //150 measured from model
+	 G4double outerRadius_pmt   = 51.0* mm /2.; //26 //52
+	 G4double outerRadius_cath  = 46.0* mm /2.; //26 //52
+	 G4double height_pmt        = 150.0* mm; //147.*mm; //150 measured from model
 	 G4double height_cath       = 0.5 * mm; //2mm
-	 G4double pmtYoffset        = 0*mm;
+	 G4double pmtYoffset        = 0.0*mm;
 	 G4double muMetalThickness = 0.5*mm;
 
 
-	 G4double ScintSlabZ = 5/2*cm;//scintXY*2+0.5*mm;
-	 G4double ScintSlabY = 25/2*cm;///barSpacingXY*(nBarsY+1)/2-4*cm;
-	 G4double ScintSlabX = 25/2*cm;//barSpacingXY*(nBarsY+1)+5*cm;//0;//2.54*1/2*cm; //inch thickness
+	 G4double ScintSlabZ = 50.0/2*mm;//scintXY*2+0.5*mm;
+	 G4double ScintSlabY = 250.0/2*mm;///barSpacingXY*(nBarsY+1)/2-4*cm;
+	 G4double ScintSlabX = 250.0/2*mm;//barSpacingXY*(nBarsY+1)+5*cm;//0;//2.54*1/2*cm; //inch thickness
 	 //G4double ScintSlabY = barSpacingXY*(nBarsY+1)/2-4*cm;
 	 //G4double ScintSlabX = barSpacingXY*(nBarsY+1)+5*cm;//0;//2.54*1/2*cm; //inch thickness
 	 //G4double ScintSlabX = ((nBarXCount-1)*6+5)/2*cm+10*cm;
@@ -246,11 +246,11 @@ G4VPhysicalVolume* mqDetectorConstruction::SetupGeometry() {
 	 G4double ScintSlabOffsetZEnd = scintZ+height_pmt+ScintSlabZ+5.23*cm; //scintZ-2.5*cm //181.5
 	 
 	 //G4double ScintPanelX = 0.274*2.54/2*cm;
-	 G4double ScintPanelX = 5/2*cm;//6/2*cm;//1.0/2*cm;
+	 G4double ScintPanelX = 50.0/2*mm;//6/2*cm;//1.0/2*cm;
 	 //G4double ScintPanelY = 7*2.54/2*cm;
 	 //G4double ScintPanelZ = 40*2.54/2*cm;
-	 G4double ScintPanelY = 25/2*cm;//(nBarsX)*scintXY*2+0.5*mm;
-	 G4double ScintPanelZ = 170/2*cm;
+	 G4double ScintPanelY = 250.0/2*mm;//(nBarsX)*scintXY*2+0.5*mm;
+	 G4double ScintPanelZ = 1700.0/2*mm;
 	 G4double ScintPanelWrapX = ScintPanelX+airGapThickness+wrapThickness;
 	 G4double ScintPanelWrapY = ScintPanelY+airGapThickness+wrapThickness;
 	 G4double ScintPanelWrapZ = ScintPanelZ+airGapThickness+wrapThickness;
@@ -266,7 +266,7 @@ G4VPhysicalVolume* mqDetectorConstruction::SetupGeometry() {
 	 G4double ScintPanelOffsetYLeft = -ScintPanelOffsetYRight;
 
 	G4double HodoX = 8.6*cm/2; //width
-	G4double HodoY = 45*cm/2; //length //horizontal bars by default
+	G4double HodoY = 45.0*cm/2; //length //horizontal bars by default
 	G4double HodoZ = 4.2*cm/2; //thickness
 
 	G4double HodoWrapX = HodoX+wrapThickness;
@@ -301,7 +301,7 @@ G4VPhysicalVolume* mqDetectorConstruction::SetupGeometry() {
 							//like the bar detector is here. It's a bit hard to say for sure, I'm going to go with 2.9m since it seems to visually represent pictures the best. Overall minor difference of like 10cm
 							//in radius won't do much either way, splitting hairs here a bit
 	 G4double wallCylRadiusOut = wallCylRadius+wallThickness;
-	 G4double wallZ = 15*m/2;
+	 G4double wallZ = 15.0*m/2;
 
 	 //G4double floorCutoutDepthX = (10*cm+wallCylRadius)/2;
 	 G4double floorCutoutDepthX = (14*cm+(7*2.54*cm-5*cm)+wallCylRadius)/2;

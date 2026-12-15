@@ -164,10 +164,10 @@ G4VPhysicalVolume* mqDetectorConstruction::SetupGeometry() {
 
 	G4double measurementPos=243*mm;
 	G4double wrapRefl = 0.97;//0.97;
-	G4double scintX = 50/2*mm;
-	G4double scintY = 50/2*mm;
-	G4double scintXY = 50/2*mm;
-	G4double scintZ  = 800/2*mm;//(each of these dimensions represents the half-width; e.g. this is 600mm long)
+	G4double scintX = 50.0/2*mm;
+	G4double scintY = 50.0/2*mm;
+	G4double scintXY = 50.0/2*mm;
+	G4double scintZ  = 800.0/2*mm;//(each of these dimensions represents the half-width; e.g. this is 600mm long)
 
 	G4double airGapThickness = 0.05*cm; //0.2*mm; //1*mm
 	G4double wrapThickness = 0.05*cm; //0.15*mm; //3*mm
@@ -199,22 +199,22 @@ G4VPhysicalVolume* mqDetectorConstruction::SetupGeometry() {
 	this->SetNBarPerLayer(nBarXCount*nBarYCount);
 	this->SetNLayer(nLayers);
  
-	 G4double outerRadius_pmt   = 51* mm /2.; //26 //52
-	 G4double outerRadius_cath  = 46* mm /2.; //26 //52
-	 G4double height_pmt        = 147* mm; //142.*mm;
+	 G4double outerRadius_pmt   = 51.0* mm /2.; //26 //52
+	 G4double outerRadius_cath  = 46.0* mm /2.; //26 //52
+	 G4double height_pmt        = 147.0* mm; //142.*mm;
 	 G4double height_cath       = 2.0 * mm; //2mm
 	 G4double muMetalThickness = 0.5*mm;
 
-	 G4double ScintSlabX = 60/2*cm;
-	 G4double ScintSlabY = 40/2*cm;
-	 G4double ScintSlabZ = 5/2*cm;
+	 G4double ScintSlabX = 600.0/2*mm;
+	 G4double ScintSlabY = 400.0/2*mm;
+	 G4double ScintSlabZ = 50.0/2*mm;
 	 G4double ScintSlabWrapX = ScintSlabX+airGapThickness+wrapThickness;
 	 G4double ScintSlabWrapY = ScintSlabY+airGapThickness+wrapThickness;
 	 G4double ScintSlabWrapZ = ScintSlabZ+airGapThickness+wrapThickness;
 	 G4double ScintSlabAirGapX = ScintSlabX+airGapThickness;
 	 G4double ScintSlabAirGapY = ScintSlabY+airGapThickness;
 	 G4double ScintSlabAirGapZ = ScintSlabZ+airGapThickness;
-	 G4double ScintPassSlabX = 1*cm/2;
+	 G4double ScintPassSlabX = 1.0*cm/2;
 	 G4double ScintPassSlabY = ScintSlabWrapY*2+1*cm;
 	 G4double ScintPassSlabZ = ScintSlabWrapX*2;
 
