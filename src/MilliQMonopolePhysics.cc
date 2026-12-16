@@ -142,7 +142,6 @@ void MilliQMonopolePhysics::ConstructProcess()
   hhioni->SetMinKinEnergy(emin);
   hhioni->SetMaxKinEnergy(emax);
   ph->RegisterProcess(hhioni, fMpl);
-  pManager->AddProcess(hhioni,-1,2,2);
 
   G4double energyLimit = 1.*MeV;
   G4hMultipleScattering* mscmcp = new G4hMultipleScattering();

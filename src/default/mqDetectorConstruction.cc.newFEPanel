@@ -168,10 +168,10 @@ G4VPhysicalVolume* mqDetectorConstruction::SetupGeometry() {
  
 
 	G4double wrapRefl = 0.97;//0.97;
-	G4double scintX = 50/2*mm;
-	G4double scintY = 50/2*mm;
-	G4double scintXY = 50/2*mm;
-	G4double scintZ  = 600/2*mm;//(each of these dimensions represents the half-width; e.g. this is 600mm long)
+	G4double scintX = 50.0/2*mm;
+	G4double scintY = 50.0/2*mm;
+	G4double scintXY = 50.0/2*mm;
+	G4double scintZ  = 600.0/2*mm;//(each of these dimensions represents the half-width; e.g. this is 600mm long)
 	G4double subBarSpacing = 1*mm;
 
 	G4double airGapThickness = 0.05*cm; //1*mm
@@ -230,9 +230,9 @@ G4VPhysicalVolume* mqDetectorConstruction::SetupGeometry() {
 	 G4double ScintSlabYFront2 = 20.32/2*cm; //25/2*cm;///barSpacingXY*(nBarsY+1)/2-4*cm;
 	 G4double ScintSlabXFront1 = 30.5/2*cm; //25/2*cm;//barSpacingXY*(nBarsY+1)+5*cm;//0;//2.54*1/2*cm; //inch thickness
 	 G4double ScintSlabXFront2 = 30.5/2*cm; //25/2*cm;//barSpacingXY*(nBarsY+1)+5*cm;//0;//2.54*1/2*cm; //inch thickness
-	 G4double ScintSlabZEnd = 5/2*cm;//scintXY*2+0.5*mm;
-	 G4double ScintSlabYEnd = 25/2*cm;///barSpacingXY*(nBarsY+1)/2-4*cm;
-	 G4double ScintSlabXEnd = 25/2*cm;//barSpacingXY*(nBarsY+1)+5*cm;//0;//2.54*1/2*cm; //inch thickness
+	 G4double ScintSlabZEnd = 5.0/2*cm;//scintXY*2+0.5*mm;
+	 G4double ScintSlabYEnd = 25.0/2*cm;///barSpacingXY*(nBarsY+1)/2-4*cm;
+	 G4double ScintSlabXEnd = 25.0/2*cm;//barSpacingXY*(nBarsY+1)+5*cm;//0;//2.54*1/2*cm; //inch thickness
 	 G4double frontPanelOverlapShift = 6.3*cm; //The relative shift of the two slabs to form a longer front end panel (verify!) 
 	 //G4double ScintSlabY = barSpacingXY*(nBarsY+1)/2-4*cm;
 	 //G4double ScintSlabX = barSpacingXY*(nBarsY+1)+5*cm;//0;//2.54*1/2*cm; //inch thickness
@@ -265,11 +265,11 @@ G4VPhysicalVolume* mqDetectorConstruction::SetupGeometry() {
 	 G4double ScintSlabOffsetZEnd = scintZ+height_pmt+ScintSlabZEnd+5.23*cm; //scintZ-2.5*cm //181.5
 	 
 	 //G4double ScintPanelX = 0.274*2.54/2*cm;
-	 G4double ScintPanelX = 5/2*cm;//6/2*cm;//1.0/2*cm;
+	 G4double ScintPanelX = 50.0/2*mm;//6/2*cm;//1.0/2*cm;
 	 //G4double ScintPanelY = 7*2.54/2*cm;
 	 //G4double ScintPanelZ = 40*2.54/2*cm;
-	 G4double ScintPanelY = 25/2*cm;//(nBarsX)*scintXY*2+0.5*mm;
-	 G4double ScintPanelZ = 170/2*cm;
+	 G4double ScintPanelY = 250.0/2*mm;//(nBarsX)*scintXY*2+0.5*mm;
+	 G4double ScintPanelZ = 1700.0/2*mm;
 	 G4double ScintPanelWrapX = ScintPanelX+airGapThickness+wrapThickness;
 	 G4double ScintPanelWrapY = ScintPanelY+airGapThickness+wrapThickness;
 	 G4double ScintPanelWrapZ = ScintPanelZ+airGapThickness+wrapThickness;
